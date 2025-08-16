@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: example-config
+data:
+  config_enabled: "true"
+  config.json: |
+    {
+      "environment" : "prod",
+      "version" : "1.0.2"
+    }
